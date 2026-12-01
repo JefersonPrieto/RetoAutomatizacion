@@ -1,14 +1,11 @@
 package com.qvision.tasks;
 
-import com.qvision.userInterfaces.FormularioRegistroPage;
 import com.qvision.userInterfaces.IniciarSesionPage;
-import com.qvision.utils.GeneradorCorreo;
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.Task;
 import net.serenitybdd.screenplay.Tasks;
 import net.serenitybdd.screenplay.actions.Click;
 import net.serenitybdd.screenplay.actions.Enter;
-import net.serenitybdd.screenplay.waits.Wait;
 import net.serenitybdd.screenplay.waits.WaitUntil;
 
 import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.isVisible;
@@ -34,7 +31,7 @@ public class IngresarDatosLogin implements Task {
     @Override
     public <T extends Actor> void performAs(T actor) {
         String correoAUsar = (correo != null) ? correo : recordar(actor, "CorreoRegistrado");
-        String contrasenaAUsar = (contrasena != null) ? contrasena : recordar(actor, "ContraseñaRegistrada");
+        String contrasenaAUsar = (contrasena != null) ? contrasena : recordar(actor, "ClaveRegistrada");
         actor.attemptsTo(
                 WaitUntil.the(IniciarSesionPage.TXT_CORREO_ELECTRONICO, isVisible()),
                 Enter.theValue(correoAUsar).into(IniciarSesionPage.TXT_CORREO_ELECTRONICO),
