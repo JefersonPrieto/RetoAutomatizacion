@@ -9,7 +9,7 @@ public class IniciarSesionPage {
                     locatedBy("//a[@data-test='register-link']");
 
     public static final Target FORM_INICIO_SESION = Target
-            .the("Registro de usuario Exitoso y validacion de Texto de Iniciode sesion")
+            .the("Registro de usuario Exitoso y validacion de Texto de Inicio de sesion")
             .locatedBy("//form[@data-test='login-form']");
 
     public static final Target TXT_CORREO_ELECTRONICO = Target
@@ -23,4 +23,8 @@ public class IniciarSesionPage {
     public static final Target BTN_INICIAR_SESION = Target
             .the("Boton para iniciar sesión")
             .locatedBy("//input[@data-test='login-submit']");
+
+    public static final Target TXT_CREDENCIALES_INVALIDAS = Target
+            .the("Mensaje de error del Logueo")
+            .locatedBy("//div[text()='Invalid email or password']");
 }

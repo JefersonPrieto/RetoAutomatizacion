@@ -1,7 +1,7 @@
 # language: es
 Característica: Como usuario quiero Ordenar el catalogo por precio de menor a mayor
-      y validar que todos los productos listados
-      quedaron correctamente ordenados
+                y validar que todos los productos listados
+                quedaron correctamente ordenados
 
 
   Escenario: Ordenamiento y filtros de productos

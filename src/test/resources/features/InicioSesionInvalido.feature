@@ -8,4 +8,6 @@ Característica: Como usuario quiero intentar iniciar sesion
 
     Dado que ingreso a la pagina de iniciar sesion
     Cuando ingreso credenciales invalidas de inicio de sesion
+      | correo                               | clave     |
+      | noexiste@correo.com                  | Clave123* |
     Entonces valido el mensaje de inicio de sesion fallido

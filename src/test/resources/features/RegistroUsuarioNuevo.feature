@@ -1,8 +1,8 @@
 # language: es
 Característica: Registro de usuario nuevo
-    Como usuario de ToolShop
-    Quiero registrarme en la página
-    Para iniciar sesion con mi usuario recien creado
+                Como usuario de ToolShop,
+                Quiero registrarme en la página
+                Para iniciar sesion con mi usuario recien creado
 
     Escenario: Registrar usuario nuevo
 
